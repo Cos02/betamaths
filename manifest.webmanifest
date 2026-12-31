@@ -1,0 +1,26 @@
+{
+  "name": "Formulario di Matematica",
+  "short_name": "Formulario",
+  "description": "Formule e teoremi di matematica spiegati da zero, con dimostrazioni semplici, figure geometriche e funzionamento offline.",
+  "lang": "it",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090d14",
+  "theme_color": "#0b0f17",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
