@@ -1,0 +1,42 @@
+===========================================================
+   COME APRIRE IL FORMULARIO DI MATEMATICA SU WINDOWS
+===========================================================
+
+MODO 1 (CONSIGLIATO — Attiva la vera app PWA offline!)
+-----------------------------------------------------------
+1. Apri la cartella "Lavoro".
+2. Fai doppio clic sul file:  Apri_Formulario.bat
+3. Si aprira una piccola finestra nera (lasciala aperta!)
+   e subito dopo si aprira automaticamente il browser
+   con il Formulario di Matematica.
+4. (Facoltativo) In Edge o Chrome puoi cliccare sul pulsante
+   "Installa" in alto a destra oppure sull'icona a destra
+   nella barra degli indirizzi per aggiungerlo come app
+   con la sua icona sul Desktop o nel menu Start!
+5. Quando hai finito, chiudi pure la finestra nera.
+
+MODO 2 (VELOCISSIMO — Senza server)
+-----------------------------------------------------------
+1. Apri la cartella "Lavoro".
+2. Fai doppio clic sul file:  index.html
+3. Si apre subito nel browser e funziona gia senza internet!
+   (Nota: la funzione "Installa come app" richiede il Modo 1.)
+
+COME MODIFICARE O AGGIUNGERE UNA FORMULA IN FUTURO
+-----------------------------------------------------------
+Ogni singola formula si trova nel proprio file separato
+dentro la cartella:
+  Lavoro\data\voci\<categoria>\<nome-formula>.js
+
+Per correggere una formula, basta modificare SOLO quel file
+(o chiedermelo indicando il nome della formula): tutto il resto
+dell'app non viene toccato!
+
+COME USARLO SUL TELEFONO
+-----------------------------------------------------------
+Le PWA da telefono si installano da un indirizzo web https://
+(per esempio caricando gratuitamente la cartella "Lavoro" su
+GitHub Pages oppure Netlify Drop). Una volta aperto l'indirizzo
+sul telefono, basta toccare "Aggiungi a schermata Home" (iPhone)
+o "Installa app" (Android) e funzionera anche completamente
+offline!
